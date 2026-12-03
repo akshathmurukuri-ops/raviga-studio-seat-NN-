@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio Seats</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Studio Seats</h1>
+    <p class="sub">Reserve a desk in the studio for the day.</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel controls" aria-label="Booking controls">
+      <label for="date">Date</label>
+      <input type="date" id="date">
+
+      <label for="name">Your name</label>
+      <input type="text" id="name" placeholder="e.g. Sam Taylor" autocomplete="name">
+
+      <div class="legend" aria-hidden="true">
+        <span><i class="dot free"></i>Free</span>
+        <span><i class="dot mine"></i>Yours</span>
+        <span><i class="dot taken"></i>Taken</span>
+      </div>
+
+      <p id="summary" class="summary" aria-live="polite"></p>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" aria-label="Floor plan">
+      <div id="floor" class="floor"></div>
+    </section>
+
+    <section class="panel" aria-label="Bookings for the selected day">
+      <h2>Bookings</h2>
+      <ul id="bookings" class="bookings"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
